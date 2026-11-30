@@ -1,1 +1,88 @@
-{"date":"29-11-2026","fx":[{"buy":5034.0,"code":"USD","name":"United State","sell":5134.0},{"buy":5453.0,"code":"EUR","name":"European Union","sell":5618.0},{"buy":3863.0,"code":"SGD","name":"Singapore","sell":3963.0},{"buy":1211.0,"code":"MYR","name":"Malaysia","sell":1247.0},{"buy":751.0,"code":"CNY","name":"China","sell":774.0},{"buy":147.26,"code":"THB","name":"Thailand","sell":151.72},{"buy":31.35,"code":"JPY","name":"Japan","sell":32.3}],"prev":{"CNY":{"buy":749.0,"sell":772.0},"EUR":{"buy":5450.0,"sell":5615.0},"JPY":{"buy":31.25,"sell":32.2},"MYR":{"buy":1209.0,"sell":1245.0},"SGD":{"buy":3860.0,"sell":3960.0},"THB":{"buy":147.06,"sell":151.52},"USD":{"buy":5030.0,"sell":5130.0}},"session":"Daily","source_note":"SYNTHETIC board 29-11-2026 - NO reliable board confirmed today. The only '29 Nov' board found (Myanmar Knowledge Hub blog, http://myanmarknowledgehub.blogspot.com/2026/11/blog-post_70.html, published 09:35 Yangon 29 Nov, claiming 'as of ~9:18 AM') is byte-identical to the 28 Nov board - same values AND same deltas (USD 5,030/5,130, -210; EUR 5,450/5,615; gold 16-pae old 10,100,000/10,200,000, -140,000) - i.e. a copy-paste repost of yesterday's numbers, not a genuine new board. No second source: DVB's latest board found is dated 28 Nov (pre-drop levels USD 5,240/5,340); Telegram boards t.me/s/gdbprice and t.me/s/moneychanger_myanmar unreadable (landing pages only, same as 26-27 Nov); social search found no Myanmar street board for 29 Nov. SHARP-MOVE CONTEXT: yesterday was a -210 USD drop day; etcurrency.com P2P parallel aggregate suggests USD bounced today (29 Nov mid ~5,153, +1.06% vs 28 Nov 5,099), so the flat repost is misleading - synthetic board uses small positive deltas from the 28 Nov live board: USD +4, EUR +3, SGD +3, MYR +2, CNY +2, THB +0.20, JPY +0.10, spreads unchanged. YGEA MeeLin not published - carried forward 6950000. Spot REAL: XAU/USD 3652.33 (Finnhub current price, 27 Nov close; weekend market closed; goldprice.com 3654.27 at 8:08 PM ET 28 Nov and blog's own 3653.97 corroborate).","spot":3652.33,"spotTime":"10:37 AM","synthetic":true,"updated":"10:37 AM","weekly_close_date":null,"weekly_close_price":null,"weekly_open_date":null,"weekly_open_price":null,"ygea_meelin":6950000.0}
+{
+  "date": "30-11-2026",
+  "fx": [
+    {
+      "buy": 5180.0,
+      "code": "USD",
+      "name": "United State",
+      "sell": 5345.0
+    },
+    {
+      "buy": 5650.0,
+      "code": "EUR",
+      "name": "European Union",
+      "sell": 5830.0
+    },
+    {
+      "buy": 4000.0,
+      "code": "SGD",
+      "name": "Singapore",
+      "sell": 4100.0
+    },
+    {
+      "buy": 1256.0,
+      "code": "MYR",
+      "name": "Malaysia",
+      "sell": 1295.0
+    },
+    {
+      "buy": 779.0,
+      "code": "CNY",
+      "name": "China",
+      "sell": 803.0
+    },
+    {
+      "buy": 152.67,
+      "code": "THB",
+      "name": "Thailand",
+      "sell": 157.48
+    },
+    {
+      "buy": 32.5,
+      "code": "JPY",
+      "name": "Japan",
+      "sell": 33.53
+    }
+  ],
+  "prev": {
+    "CNY": {
+      "buy": 751.0,
+      "sell": 774.0
+    },
+    "EUR": {
+      "buy": 5453.0,
+      "sell": 5618.0
+    },
+    "JPY": {
+      "buy": 31.35,
+      "sell": 32.3
+    },
+    "MYR": {
+      "buy": 1211.0,
+      "sell": 1247.0
+    },
+    "SGD": {
+      "buy": 3863.0,
+      "sell": 3963.0
+    },
+    "THB": {
+      "buy": 147.26,
+      "sell": 151.72
+    },
+    "USD": {
+      "buy": 5034.0,
+      "sell": 5134.0
+    }
+  },
+  "session": "Daily",
+  "source_note": "SOURCED board 30-11-2026 (morning, as of ~9:08 AM Yangon) - Myanmar Knowledge Hub blog, http://myanmarknowledgehub.blogspot.com/2026/11/blog-post_746.html (published 30 Nov 09:11 Yangon). Genuine new post, NOT a repost: every delta is internally consistent with the 29 Nov board (USD 5,030+150=5,180 / 5,130+215=5,345; EUR +200/+215; SGD +140; THB +5.61/+5.96; CNY +30/+31; MYR +47/+50; JPY +1.25/+1.33). SHARP-MOVE DAY: USD sell +215, gold 16-pae old +100,000 (10,200,000/10,300,000) after yesterday's -210 drop. Cross-check: ETCurrency P2P parallel aggregate observed 30 Nov 00:50 UTC (07:20 Yangon) USD buy 5,218 / sell 5,467.5 - directionally confirms the rebound (above both yesterday's board and today's street board, as P2P aggregates typically run). DVB's latest board found is 29 Nov (USD 5,030/5,130), confirming the 29 Nov baseline. Telegram boards t.me/s/gdbprice and t.me/s/moneychanger_myanmar unreadable (landing pages only, same as 26-29 Nov). YGEA MeeLin not published - carried forward 6950000. Spot REAL: XAU/USD 3670.895 (Finnhub/OANDA latest, corroborated by goldprice.com $3,666-3,676 and Kitco $3,674.40).",
+  "spot": 3670.895,
+  "spotTime": "10:37 AM",
+  "synthetic": false,
+  "updated": "9:08 AM",
+  "weekly_close_date": null,
+  "weekly_close_price": null,
+  "weekly_open_date": null,
+  "weekly_open_price": null,
+  "ygea_meelin": 6950000.0
+}
