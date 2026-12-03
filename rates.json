@@ -1,1 +1,32 @@
-{"date":"02-12-2026","fx":[{"buy":5210.0,"code":"USD","name":"United State","sell":5310.0},{"buy":5600.0,"code":"EUR","name":"European Union","sell":5770.0},{"buy":3970.0,"code":"SGD","name":"Singapore","sell":4070.0},{"buy":1245.0,"code":"MYR","name":"Malaysia","sell":1283.0},{"buy":773.0,"code":"CNY","name":"China","sell":796.0},{"buy":151.67,"code":"THB","name":"Thailand","sell":156.25},{"buy":32.18,"code":"JPY","name":"Japan","sell":33.16}],"prev":{"CNY":{"buy":773.0,"sell":796.0},"EUR":{"buy":5600.0,"sell":5770.0},"JPY":{"buy":32.18,"sell":33.16},"MYR":{"buy":1245.0,"sell":1283.0},"SGD":{"buy":3970.0,"sell":4070.0},"THB":{"buy":151.67,"sell":156.25},"USD":{"buy":5210.0,"sell":5310.0}},"session":"Daily","source_note":"SOURCED board 02-12-2026 (morning, as of ~9:30 AM Yangon) - Myanmar Knowledge Hub blog, http://myanmarknowledgehub.blogspot.com/2026/12/blog-post_549.html (published 2 Dec 09:43 Yangon, new post - not a repost). FX board UNCHANGED from 1 Dec (all 7 currencies identical, deltas vs 30 Nov identical) - consistent with the same blog's 1 Dec afternoon post which stated FX 'stable, unchanged from morning'. Gold 16-pae old 10,170,000/10,270,000 - identical to 1 Dec afternoon, flat overnight; the post's '(+20,000)' label is inconsistent with the 1 Dec afternoon figure (flat) and with 1 Dec morning 10,180,000/10,280,000 (-10,000) - numbers posted as published, label ignored. World gold in the post 3,580.64 (-54.16) corroborated by thegoldprice.net $3,579.54 and world-gold.org $3,584.78. Telegram boards t.me/s/gdbprice and t.me/s/moneychanger_myanmar unreadable (landing pages only, same as 26 Nov-1 Dec). Facebook social search returned no Dec 2 board posts. YGEA MeeLin not published - carried forward 6950000. CONFLICT FLAG: a 1 Dec YouTube video ('What Soaring 5,350 Kyat Dollar Rates...') quotes open-market USD 5,350, SGD 4,100 and gold near 10.4M - consistently ~1-2% above this shop board; board posted as published per policy. Spot REAL: XAU/USD 3580.64 (board's published world gold ~9:30 AM, corroborated by thegoldprice.net $3,579.54 and Finnhub/OANDA $3,595.23).","spot":3580.64,"spotTime":"9:30 AM","synthetic":false,"updated":"9:30 AM","weekly_close_date":null,"weekly_close_price":null,"weekly_open_date":null,"weekly_open_price":null,"ygea_meelin":6950000.0}
+{
+  "date": "03-12-2026",
+  "fx": [
+    {"buy": 5160.0, "code": "USD", "name": "United State", "sell": 5260.0},
+    {"buy": 5540.0, "code": "EUR", "name": "European Union", "sell": 5715.0},
+    {"buy": 3950.0, "code": "SGD", "name": "Singapore", "sell": 4050.0},
+    {"buy": 1225.0, "code": "MYR", "name": "Malaysia", "sell": 1263.0},
+    {"buy": 767.0, "code": "CNY", "name": "China", "sell": 791.0},
+    {"buy": 150.37, "code": "THB", "name": "Thailand", "sell": 155.08},
+    {"buy": 31.79, "code": "JPY", "name": "Japan", "sell": 32.78}
+  ],
+  "prev": {
+    "USD": {"buy": 5210.0, "sell": 5310.0},
+    "EUR": {"buy": 5600.0, "sell": 5770.0},
+    "SGD": {"buy": 3970.0, "sell": 4070.0},
+    "MYR": {"buy": 1245.0, "sell": 1283.0},
+    "CNY": {"buy": 773.0, "sell": 796.0},
+    "THB": {"buy": 151.67, "sell": 156.25},
+    "JPY": {"buy": 32.18, "sell": 33.16}
+  },
+  "session": "Daily",
+  "source_note": "SOURCED board 03-12-2026 (morning, as of ~9:14 AM Yangon) - Myanmar Knowledge Hub blog, https://myanmarknowledgehub.blogspot.com/2026/12/blog-post_330.html (published 3 Dec 09:18 Yangon, new post - not a repost). FX vs 2 Dec morning board: USD -50/-50, EUR -60/-55, SGD -20/-20, MYR -20/-20, CNY -6/-5, THB -1.30/-1.17, JPY -0.39/-0.38. Gold 16-pae old 10,200,000/10,300,000 - the blog labels it (+50,000) vs the 2 Dec afternoon board, but the afternoon board was 10,130,000/10,230,000, so the rise is actually +70,000; numbers posted as published, label ignored. USD '(0)' label is vs the blog's own 2 Dec afternoon board (which reported USD -40 from the morning 5210/5310, i.e. ~5170/5270); vs the live 2 Dec morning board USD is -50/-50. World gold in the post 3,664.10 (+40.63) corroborated by Finnhub $3,663.7, gramrate $3,665 (03:01 UTC), thegoldprice.net $3,666.80 and goldprice.dev $3,664.54. CONFLICT FLAG: etcurrency.com P2P indicative USD buy 5,234 / sell 5,303.5 (observed 03:40 UTC / 10:10 Yangon) sits ~1.4%/0.8% above this shop board - same pattern as the 1 Dec YouTube quote; board posted as published per policy. Telegram boards t.me/s/gdbprice and t.me/s/moneychanger_myanmar unreadable (landing pages only, same as 26 Nov-2 Dec). Facebook social search returned no Dec 3 board posts (one thin post mentioning '665' only). YGEA MeeLin not published - carried forward 6950000. Spot REAL: XAU/USD 3664.10 (board's published world gold ~9:14 AM, corroborated as above).",
+  "spot": 3664.1,
+  "spotTime": "9:14 AM",
+  "synthetic": false,
+  "updated": "9:14 AM",
+  "weekly_close_date": null,
+  "weekly_close_price": null,
+  "weekly_open_date": null,
+  "weekly_open_price": null,
+  "ygea_meelin": 6950000.0
+}
