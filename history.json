@@ -1,5 +1,5 @@
 {
-  "updated": "03-12-2026 20:05",
+  "updated": "04-12-2026 20:05",
   "entries": [
     {
       "date": "01-11-2026",
@@ -348,6 +348,51 @@
           "code": "TWD",
           "buy": 145.0,
           "sell": 148.0
+        }
+      ]
+    },
+    {
+      "date": "04-12-2026",
+      "session": "Daily",
+      "updated": "9:18 AM",
+      "spot": 3721.45,
+      "spotTime": "9:18 AM",
+      "ygea_meelin": 6950000.0,
+      "fx": [
+        {
+          "code": "USD",
+          "buy": 5180.0,
+          "sell": 5280.0
+        },
+        {
+          "code": "EUR",
+          "buy": 5545.0,
+          "sell": 5720.0
+        },
+        {
+          "code": "SGD",
+          "buy": 3960.0,
+          "sell": 4060.0
+        },
+        {
+          "code": "MYR",
+          "buy": 1227.0,
+          "sell": 1266.0
+        },
+        {
+          "code": "CNY",
+          "buy": 710.0,
+          "sell": 794.0
+        },
+        {
+          "code": "THB",
+          "buy": 151.52,
+          "sell": 156.25
+        },
+        {
+          "code": "JPY",
+          "buy": 31.89,
+          "sell": 32.89
         }
       ]
     },
