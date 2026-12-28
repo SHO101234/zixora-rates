@@ -1,5 +1,5 @@
 {
-  "updated": "24-12-2026 20:05",
+  "updated": "28-12-2026 20:05",
   "entries": [
     {
       "date": "01-11-2026",
@@ -3467,6 +3467,51 @@
       ]
     },
     {
+      "date": "25-12-2026",
+      "session": "Daily",
+      "updated": "9:35 AM",
+      "spot": 3636.1,
+      "spotTime": "10:21 AM",
+      "ygea_meelin": 6950000.0,
+      "fx": [
+        {
+          "code": "USD",
+          "buy": 5530.0,
+          "sell": 5640.0
+        },
+        {
+          "code": "EUR",
+          "buy": 5855.0,
+          "sell": 6050.0
+        },
+        {
+          "code": "SGD",
+          "buy": 4210.0,
+          "sell": 4330.0
+        },
+        {
+          "code": "MYR",
+          "buy": 1315.0,
+          "sell": 1359.0
+        },
+        {
+          "code": "CNY",
+          "buy": 820.0,
+          "sell": 848.0
+        },
+        {
+          "code": "THB",
+          "buy": 161.29,
+          "sell": 166.67
+        },
+        {
+          "code": "JPY",
+          "buy": 33.823,
+          "sell": 34.951
+        }
+      ]
+    },
+    {
       "date": "26-10-2026",
       "session": "Daily",
       "updated": "10:36 AM",
@@ -3553,6 +3598,51 @@
           "code": "JPY",
           "buy": 33.13,
           "sell": 34.19
+        }
+      ]
+    },
+    {
+      "date": "26-12-2026",
+      "session": "Daily",
+      "updated": "10:35 AM",
+      "spot": 3636.1,
+      "spotTime": "10:35 AM",
+      "ygea_meelin": 6950000.0,
+      "fx": [
+        {
+          "code": "USD",
+          "buy": 5535.0,
+          "sell": 5645.0
+        },
+        {
+          "code": "EUR",
+          "buy": 5858.0,
+          "sell": 6053.0
+        },
+        {
+          "code": "SGD",
+          "buy": 4214.0,
+          "sell": 4334.0
+        },
+        {
+          "code": "MYR",
+          "buy": 1317.0,
+          "sell": 1361.0
+        },
+        {
+          "code": "CNY",
+          "buy": 823.0,
+          "sell": 851.0
+        },
+        {
+          "code": "THB",
+          "buy": 161.49,
+          "sell": 166.87
+        },
+        {
+          "code": "JPY",
+          "buy": 33.923,
+          "sell": 35.051
         }
       ]
     },
@@ -3647,6 +3737,51 @@
       ]
     },
     {
+      "date": "27-12-2026",
+      "session": "Daily",
+      "updated": "10:35 AM",
+      "spot": 3636.7,
+      "spotTime": "10:35 AM",
+      "ygea_meelin": 6950000.0,
+      "fx": [
+        {
+          "code": "USD",
+          "buy": 5532.0,
+          "sell": 5642.0
+        },
+        {
+          "code": "EUR",
+          "buy": 5853.0,
+          "sell": 6048.0
+        },
+        {
+          "code": "SGD",
+          "buy": 4212.0,
+          "sell": 4332.0
+        },
+        {
+          "code": "MYR",
+          "buy": 1314.0,
+          "sell": 1358.0
+        },
+        {
+          "code": "CNY",
+          "buy": 819.0,
+          "sell": 847.0
+        },
+        {
+          "code": "THB",
+          "buy": 161.34,
+          "sell": 166.72
+        },
+        {
+          "code": "JPY",
+          "buy": 33.823,
+          "sell": 34.951
+        }
+      ]
+    },
+    {
       "date": "28-10-2026",
       "session": "Daily",
       "updated": "10:36 AM",
@@ -3733,6 +3868,51 @@
           "code": "JPY",
           "buy": 31.25,
           "sell": 32.2
+        }
+      ]
+    },
+    {
+      "date": "28-12-2026",
+      "session": "Daily",
+      "updated": "10:35 AM",
+      "spot": 3592.5,
+      "spotTime": "10:13 AM",
+      "ygea_meelin": 6950000.0,
+      "fx": [
+        {
+          "code": "USD",
+          "buy": 5527.0,
+          "sell": 5637.0
+        },
+        {
+          "code": "EUR",
+          "buy": 5848.0,
+          "sell": 6043.0
+        },
+        {
+          "code": "SGD",
+          "buy": 4207.0,
+          "sell": 4327.0
+        },
+        {
+          "code": "MYR",
+          "buy": 1310.0,
+          "sell": 1354.0
+        },
+        {
+          "code": "CNY",
+          "buy": 815.0,
+          "sell": 843.0
+        },
+        {
+          "code": "THB",
+          "buy": 161.04,
+          "sell": 166.42
+        },
+        {
+          "code": "JPY",
+          "buy": 33.723,
+          "sell": 34.851
         }
       ]
     },
