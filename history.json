@@ -1,6 +1,51 @@
 {
-  "updated": "31-12-2026 20:05",
+  "updated": "01-01-2027 20:05",
   "entries": [
+    {
+      "date": "01-01-2027",
+      "session": "Daily",
+      "updated": "10:36 AM",
+      "spot": 3578.07,
+      "spotTime": "10:36 AM",
+      "ygea_meelin": 6950000.0,
+      "fx": [
+        {
+          "code": "USD",
+          "buy": 5490.0,
+          "sell": 5610.0
+        },
+        {
+          "code": "EUR",
+          "buy": 5802.0,
+          "sell": 5997.0
+        },
+        {
+          "code": "SGD",
+          "buy": 4179.0,
+          "sell": 4299.0
+        },
+        {
+          "code": "MYR",
+          "buy": 1307.0,
+          "sell": 1351.0
+        },
+        {
+          "code": "CNY",
+          "buy": 817.0,
+          "sell": 845.0
+        },
+        {
+          "code": "THB",
+          "buy": 160.52,
+          "sell": 165.9
+        },
+        {
+          "code": "JPY",
+          "buy": 33.152,
+          "sell": 34.28
+        }
+      ]
+    },
     {
       "date": "01-11-2026",
       "session": "Daily",
